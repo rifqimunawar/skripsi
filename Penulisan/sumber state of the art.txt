@@ -1,0 +1,86 @@
+1.
+Penerapan Teknologi QR Code untuk
+Memantau Proses Ronda di Desa
+Ciberem Sumbang, 
+
+Jurnal Pengabdian Mitra Masyarakat (JPMM)
+e-ISSN : 2656-9000
+
+https://ejournal.amikompurwokerto.ac.id/index.php/jpmm/article/view/945
+
+
+2.
+Perancangan Sistem Absensi Pegawai Berbasis Web Pada
+Kantor Desa Cibentang Menggunakan Metode Waterfall
+
+JURIHUM : Jurnal Inovasi dan Humaniora
+Volume 1, No. 1 Juni 2023
+ISSN 9999-9999 (media online)
+
+https://jurnalmahasiswa.com/index.php/Jurihum/article/view/122
+
+3.
+Aplikasi Absensi Dengan Metode GeolocationBerbasis Web(Studi Kasus: PT. Codepolitan Integrasi Indonesia)
+
+JOURNAL INFORMATICS AND ELECTRONICS ENGINEERING, 
+ISSN 2798-1177
+
+https://ejournal.poltektedc.ac.id/index.php/jiee/article/view/546/396
+
+4.
+SISTEM INFORMASI ABSENSI PEGAWAI BERBASIS GEOLOKASI PADA UPTD KECAMATAN ASEMBAGUS
+
+Jurnal of Advance Research in Informatics (JARS)
+E-ISSN : 3025-1796
+
+https://ejournalwiraraja.com/index.php/JARS/article/view/3768
+
+5.
+Aplikasi Presensi Digital Berbasis Android Sebagai Indikator Kepatuhan Siswa di Sekolah
+
+Jurnal Sistem dan Teknologi Informasi (JustIN) 
+p-ISSN : 2460-3562 / e-ISSN : 2620-8989 
+
+https://www.researchgate.net/publication/372942950_Aplikasi_Presensi_Digital_Berbasis_Android_Sebagai_Indikator_Kepatuhan_Siswa_di_Sekolah
+
+6.
+Implementasi Aplikasi Presensi Mobile Dengan Pengenalan Wajah Dan Lokasi
+
+JURNAL ONLINE MANAJEMEN SISTEM INFORMASI
+ISSN: 2528-0082
+
+https://ejournal.unama.ac.id/index.php/jurnalmsi/article/view/1067
+
+7.
+IMPLEMENTASI APLIKASI ABSENSI KARYAWAN MENGGUNAKAN GEOLOCATION
+
+Journal of Information System Applied Management Accounting and Reserarch (JISAMAR)
+e-ISSN: 2598-8719(Online), p-ISSN: 2598-8700 ( Printed)
+
+https://journal.stmikjayakarta.ac.id/index.php/jisamar/article/view/1176
+
+
+8.
+APLIKASI PRESENSI ONLINE MENGGUNAKAN VALIDASI JARAK LOKASI PENGGUNA BERBASIS ANDROID (Study Kasus: Toko Yonix)
+
+Jurnal Informatika dan Rekayasa Perangkat Lunak (JATIKA)
+ISSN 2723-3367
+
+https://jim.teknokrat.ac.id/index.php/informatika/article/view/1865
+
+9.
+Rancangan Bangun Aplikasi Absensi Guru Menggunakan GPS Berbasis Web Dengan Responsive Android (Studi Kasus Smk Negeri 1 Rambah)
+
+Riau Jurnal Teknik Informatika (RJTI)
+ISSN 2829-2529
+
+https://www.researchgate.net/publication/383306546_Rancangan_Bangun_Aplikasi_Absensi_Guru_Menggunakan_GPS_Berbasis_Web_Dengan_Responsive_Android_Studi_Kasus_Smk_Negeri_1_Rambah
+
+
+10.
+Perancangan Sistem Informasi Presensi Karyawan Dengan Metode Prototype Menggunakan Fingerprint
+
+Journal Speed – Sentra Penelitian Engineering dan Edukasi
+ISSN : 1979-9330 (Print) - 2088-0154 (Online) 
+
+http://speed.web.id/jurnal/index.php/speed/article/view/637/629

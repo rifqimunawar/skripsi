@@ -1,0 +1,26 @@
+bab 1
+- latar belakang diperbaiki 
+- footnote
+- batasan masalah di perbaiki dengan menambahkan bahwa sistem ini sampe tesing, 
+- dibuang juga detail 
+istem yang dikembangkan tidak hanya
+menyediakan fitur utama berupa presensi ronda, tetapi juga mencakup fitur
+tambahan, seperti pencatatan iuran keamanan dan PAM swadaya. Meskipun kedua
+fitur ini tidak menjadi fokus utama dalam penelitian ini, mereka tetap memberikan
+nilai tambah pada pengembangan sistem secara keseluruhan
+
+
+revisi bab 2
+- teori teori saja yang berkaitan dengan judul maksimal 5 tahun
+- sistem yang sudah berjalan di buang pindahkan ke bab 3 
+- definisi teknologi dibuang langsung saja teknologi geolocation
+- gambar pake sumber gambar kalo bisa dari jurnal
+- teori agile diperdalam apa saja tahapannya
+- 
+
+bab 3
+- kerangka metode langusng analisis kebutuhan sistem metode pengembangan sistem, 
+intinya bab 3 adalah implementasi agile scrum.
+- uiux dimasukan ke bagian rancangan 
+
+
